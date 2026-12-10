@@ -1,6 +1,6 @@
-# Mohamad Zawavi Muda — Business Systems Analyst Portfolio
+# Mohamad Zawavi Muda — Professional Portfolio
 
-**Business Systems Analyst | Banking IT & Payments Applications | AI-Enabled Business Solutions**
+**HSE / Site Safety | Business Systems Analysis | AI Integration & Automation**
 
 Malaysia · Remote / Hybrid · Open to relocation  
 **Email:** mzawavi@gmail.com · **Phone:** +60 11-1866 9769  
@@ -17,6 +17,12 @@ My banking application responsibilities covered development and enhancement, app
 I combine this background with a Bachelor of Management Information Systems, an MBA in Islamic Banking, operational process experience and hands-on development of modern web and AI-enabled business systems.
 
 My core strength is **understanding business processes and translating them into system workflows, requirements, integrations and practical solutions**. AI coding agents accelerate implementation; business analysis and systems thinking guide what should be built and how it should work.
+
+## Safety & HSE job applications
+
+**[Open the HSE & Site Safety CV](./SAFETY_HSE_CV.md)**
+
+Safety positioning covers oil & gas and petrochemical maintenance, HSE cum logistics/facilities coordination at RBPS, the Arkema SD 2026 Site Safety Supervisor assignment, Aviation Refuelling Coordinator assignment at PDB Senai, and the current data centre painting Site Supervisor role at TK Blasting (from 4 December 2026). The CV records the SHO examination as pending and SSS Yellow Book as not registered; it does not claim either registration.
 
 ## Full Business Systems Analyst portfolio
 
@@ -72,7 +78,8 @@ Per-bowser PPM tracking, corrective maintenance follow-up, advance calendar remi
 
 ## Professional experience
 
-- **RB Plant Services Sdn Bhd | May 2024–Present** — HSE, logistics/facilities and aviation refuelling coordination responsibilities.
+- **TK Blasting Sdn Bhd | 4 Dec 2026–Present** — Site Supervisor, data centre painting project; toolbox talks, worker coordination/supervision and job-progress monitoring.
+- **RB Plant Services Sdn Bhd | May 2024–Nov 2026** — HSE cum Logistics & Facilities responsibilities for industrial and oil & gas maintenance operations; includes an Aviation Refuelling Coordinator assignment at PDB Senai (Oct–Nov 2026) and a Site Safety Supervisor assignment at Arkema SD 2026 Turnaround (Aug–Oct 2026).
 - **Ranaco Education & Training Institute | 2014–2019** — Safety Instructor.
 - **Koperasi Pembiayaan Syariah Angkasa Berhad | 2012–2014** — IT Project Manager.
 - **Bank Islam Malaysia Berhad | 1998–2012** — IT Assistant Manager; IT Application Development & Support.
@@ -81,12 +88,13 @@ Per-bowser PPM tracking, corrective maintenance follow-up, advance calendar remi
 
 - MBA, Islamic Banking — Universiti Kebangsaan Malaysia, 2012
 - Bachelor of Management Information Systems — Oklahoma City University, 1998
-- Diploma in Secretarial Sciences
 - Diploma in Personnel Management — Universiti Sultan Zainal Abidin
 
 ## Target roles
 
 Business Systems Analyst · Senior Business Analyst · IT Business Analyst · Systems Analyst · Application / Implementation Consultant · Banking Technology Business Analyst · AI Solutions Analyst
+
+**Safety / HSE roles:** HSE Coordinator · Safety Supervisor / Site Safety Supervisor (Non-YB) · Site Safety Coordinator · HSE Promoter
 
 ---
 
