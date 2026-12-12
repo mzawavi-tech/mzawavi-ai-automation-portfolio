@@ -1,8 +1,8 @@
-# Mohamad Zawavi Muda — HSE & Site Safety CV
+# Mohamad Zawavi Muda — HSE Executive CV
 
-**HSE Coordinator | Safety Supervisor | Site Safety (Non-YB)**
+**HSE EXECUTIVE | HSE COORDINATOR | SAFETY SUPERVISOR | SITE SAFETY SUPERVISOR (NON-YB)**
 
-Malaysia · Open to relevant safety and HSE opportunities  
+Malaysia · Open to HSE Executive, HSE Coordinator and relevant site safety opportunities  
 **Email:** mzawavi@gmail.com · **Phone:** +60 11-1866 9769  
 **GitHub:** https://github.com/mzawavi-tech
 
@@ -10,30 +10,31 @@ Malaysia · Open to relevant safety and HSE opportunities
 
 ## Professional profile
 
-HSE and operations professional with experience across oil & gas, petrochemical, industrial maintenance, aviation refuelling and construction/data centre environments. Previously held combined HSE, logistics and facilities responsibilities at RB Plant Services Sdn Bhd (RBPS), including HSE coordination and operational support. Undertook a Site Safety Supervisor assignment during the Arkema SD 2026 Turnaround and an Aviation Refuelling Coordinator assignment at PDB Senai. Currently a Site Supervisor on a data centre painting project, conducting toolbox talks, coordinating and supervising workers, and monitoring job progress. Also brings safety training experience from Ranaco and a strong background in documentation, workforce coordination and operational support.
+HSE and operations professional targeting **HSE Executive** and HSE Coordinator roles, with practical experience supporting health, safety and environmental activities across oil & gas, petrochemical, industrial maintenance, aviation refuelling and construction/data centre environments. Served as **HSE cum Logistics & Facilities Executive** at RB Plant Services Sdn Bhd (RBPS), coordinating safety inductions, Toolbox Talks, worksite inspections, HSE meetings, KPI reporting, HIRARC / JHA documentation support, corrective-action follow-up and ISO 45001-related documentation. Additional experience includes a Site Safety Supervisor assignment during the Arkema SD 2026 Turnaround and current site supervision on a data centre painting project, where duties include conducting Toolbox Talks, coordinating and supervising workers, and monitoring job progress. Brings earlier safety training experience from Ranaco and strong documentation, workforce coordination and operational support capabilities.
 
 ## Target roles
 
-- HSE Coordinator
-- Safety Supervisor / Site Safety Supervisor (Non-YB)
-- Site Safety Coordinator
-- HSE Promoter
-- Safety & Operations Coordinator
+1. **HSE Executive**
+2. **HSE Coordinator / EHS Coordinator**
+3. **Safety Executive / Safety Coordinator**
+4. **Safety Supervisor / Site Safety Supervisor (Non-YB)**
+5. **OSH Coordinator / OSH-C-related roles**
+6. HSE Promoter / Safety & Operations Coordinator
 
-*Apply only to roles whose stated qualification, registration and experience requirements match the candidate's actual status. Do not represent the candidate as holding an SSS Yellow Book or SHO registration.*
+*Target roles are subject to each employer's stated requirements. Do not represent the candidate as holding an SSS Yellow Book or DOSH SHO registration.*
 
-## Core competencies
+## HSE executive strengths
 
-- HSE coordination and site safety monitoring
-- Toolbox Talks (TBT), safety induction and workforce safety communication
-- Worker coordination, supervision and job-progress monitoring
+- Coordination of day-to-day HSE activities and follow-up with project / operational teams
+- Safety induction, Toolbox Talks (TBT) and workforce safety communication
+- Worksite inspection coordination, safety observations and corrective-action tracking
 - HIRARC / JHA documentation support and risk-control follow-up
-- Worksite inspections, safety observations and corrective-action tracking
 - HSE plans, reports, records, KPI monitoring and HSE committee coordination
 - ISO 45001 documentation and audit-preparation support
-- Logistics, facilities, transportation and contractor coordination
-- Aviation refuelling operations coordination
-- Bowser maintenance follow-up, PPM / CM coordination and checklist tracking
+- Coordination with contractors, vendors, project teams and operational stakeholders
+- Logistics, facilities, transportation, accommodation and workforce arrangements
+- Industrial maintenance and oil & gas project support
+- Aviation refuelling operations coordination and bowser maintenance follow-up
 
 ## Professional experience
 
@@ -41,7 +42,7 @@ HSE and operations professional with experience across oil & gas, petrochemical,
 **TK Blasting Sdn Bhd | 4 December 2026 – Present**  
 Day One Data Center, Nusajaya, Johor
 
-- Conduct toolbox talks and communicate daily work requirements to site personnel.
+- Conduct Toolbox Talks and communicate daily work requirements to site personnel.
 - Coordinate and supervise workers during painting project activities.
 - Monitor job progress and coordinate work activities with the site team.
 
@@ -49,8 +50,8 @@ Day One Data Center, Nusajaya, Johor
 **RB Plant Services Sdn Bhd (RBPS) | May 2024 – November 2026**  
 Industrial maintenance and oil & gas project support
 
-- Held combined responsibilities covering HSE coordination, logistics and facilities support for industrial and oil & gas maintenance operations.
-- Coordinated safety inductions, toolbox talks, worksite inspections, HSE meetings, KPI reporting and corrective-action follow-up.
+- Held combined executive responsibilities covering HSE coordination, logistics and facilities support for industrial and oil & gas maintenance operations.
+- Coordinated safety inductions, Toolbox Talks, worksite inspections, HSE meetings, KPI reporting and corrective-action follow-up.
 - Supported HSE plans, HIRARC / JHA records, ISO 45001 preparation, audit documentation and MYKKP workplace registration and annual reporting.
 - Coordinated transportation, accommodation, facilities, workforce arrangements and operational support with project teams, contractors and vendors.
 
@@ -93,11 +94,12 @@ Arkema Thiochemical, Kerteh, Terengganu
 - NIOSH Safety and Health Officer (SHO) course completed — examination pending
 - SSS Yellow Book: Not registered; applying under the Non-YB category
 
-## Application positioning and accuracy
+## Important application notes
 
+- Position the candidate primarily for **HSE Executive / HSE Coordinator** vacancies where the stated registration requirements match the candidate's actual status.
 - Oil & gas, petrochemical and industrial maintenance are established parts of the candidate's work history and should remain prominent.
 - The PDB Senai aviation refuelling role is an assignment through RBPS, not a separate direct-employer claim.
 - The TK Blasting data centre painting assignment began on 4 December 2026. Describe only the confirmed duties listed above; do not add unconfirmed permit-to-work, inspection, HIRARC ownership, coating inspection or other responsibilities.
 - Do not claim SSS Yellow Book registration or SHO registration. The SHO examination is pending.
 - Education is limited to the three qualifications listed above. Do not add Diploma in Secretarial Sciences.
-- Tailor this master profile to each job description without changing factual employment history or certification status.
+- Tailor this master CV to each job description without changing factual employment history or certification status.
