@@ -22,7 +22,17 @@ AI coding agents support implementation. Business understanding, requirements de
 
 - **[AI Integration & Automation CV](./AI_INTEGRATION_AUTOMATION_CV.md)**
 - **[Business Systems & AI Project Portfolio](./BUSINESS_SYSTEMS_ANALYST_PORTFOLIO.md)**
+- **[Project Evidence Guide — start here for interview review](./PROJECT-EVIDENCE-GUIDE.md)**
 - **[Complete Project Repository Index](./PROJECT_REPOSITORY_INDEX.md)**
+
+## Project case studies
+
+Each case study explains the problem, workflow, technology, contribution, documented status and an interview walkthrough.
+
+- [MiraAI — AI Knowledge & Workflow Platform](./MIRAAI-PROJECT-CASE-STUDY.md)
+- [Referly — B2B Referral & Affiliate SaaS](./REFERLY-PROJECT-CASE-STUDY.md)
+- [Aviation Bowser Maintenance — PPM / CM Workflow](./AVIATION-BOWSER-MAINTENANCE-CASE-STUDY.md)
+- [MiraAI SHO Tutor — AI-Assisted Learning & Assessment](./MIRAAI-SHO-TUTOR-PROJECT-CASE-STUDY.md)
 
 ## Selected project evidence
 
@@ -47,11 +57,8 @@ PPM tracking by individual bowser, corrective-maintenance follow-up, advance cal
 
 **Contribution focus:** operational workflow definition, reminder and checklist requirements, AI-assisted implementation direction, review and deployment support.
 
-[Read the sanitised aviation maintenance case study](./AVIATION-BOWSER-MAINTENANCE-CASE-STUDY.md)
-
 ### 4. MiraAI SHO Tutor — AI Learning Workflow
-
-AI-assisted learning and assessment concept covering tutor workflows, evaluation logic and learning/attempt tracking, with exploration of MCP integration concepts.
+AI-assisted learning and assessment tool covering grounded tutor interactions, structured answer evaluation, attempt tracking and weak-topic review.
 
 ## Core capabilities
 
