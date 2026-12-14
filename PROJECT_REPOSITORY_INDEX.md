@@ -12,6 +12,12 @@ This index brings together selected repositories and public case studies so revi
 - [Business Systems & AI Project Portfolio](./BUSINESS_SYSTEMS_ANALYST_PORTFOLIO.md)
 - [AI Integration & Automation CV](./AI_INTEGRATION_AUTOMATION_CV.md)
 
+## Website concept demo
+
+| Demo | Case study | Status |
+|---|---|---|
+| [Northline Works — Corporate Website](./demos/northline-works/index.html) | [Read case study](./NORTHLINE-WORKS-WEBSITE-CONCEPT-CASE-STUDY.md) | Static mock website for a fictional business; contact form is demo-only; no live deployment or client sale claimed. |
+
 ## Project case studies
 
 | Project | Public case study | Source access / status note |
