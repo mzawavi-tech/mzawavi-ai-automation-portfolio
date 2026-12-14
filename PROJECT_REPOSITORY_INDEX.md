@@ -12,6 +12,13 @@ This index brings together selected repositories and public case studies so revi
 - [Business Systems & AI Project Portfolio](./BUSINESS_SYSTEMS_ANALYST_PORTFOLIO.md)
 - [AI Integration & Automation CV](./AI_INTEGRATION_AUTOMATION_CV.md)
 
+## Website & Digital Solutions Showcase
+
+- [Open interactive showcase gallery](./WEBSITE-SOLUTIONS-SHOWCASE.html) — category cards with visual mock screen previews and links to each full mock website.
+- [AmanahPro personal sales hub](./demos/amanahpro-personal-sales-hub/index.html) — fictional takaful advisor landing page; reusable concept for property and product agents.
+- [SwiftHaul Logistics](./demos/swifthaul-logistics/index.html) — fictional logistics SME website.
+- [Logistics website and system scope](./LOGISTICS-WEBSITE-AND-SYSTEM-SCOPE.md) — optional database modules and scope boundaries.
+
 ## SME sales page demo
 
 | Demo | Case study | Status |
