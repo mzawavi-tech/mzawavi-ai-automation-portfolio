@@ -2,44 +2,56 @@
 
 **Mohamad Zawavi Muda** · [GitHub Profile](https://github.com/mzawavi-tech) · [Main Portfolio](https://github.com/mzawavi-tech/mzawavi-ai-automation-portfolio)
 
-This index brings together the repositories under my GitHub account so reviewers can see the range of systems, prototypes and automation projects I have worked on.
+This index brings together selected repositories and public case studies so reviewers can understand the project scope and inspect available evidence.
 
-> **Access note:** A repository marked **Public** can be opened directly. A repository marked **Private** is listed for portfolio completeness, but its source code is not visible to external reviewers unless access is granted. Project descriptions are intentionally brief and limited to the information suitable for a public portfolio.
+> **Access note:** A repository marked **Private** cannot be inspected by external reviewers unless access is granted. Public case studies remain readable and describe the work at a sanitized level. No unverified demo links are claimed.
 
-## Public repositories
+## Start here — interview evidence
 
-| Repository | Area | What to look at |
+- [Project Evidence Guide](./PROJECT-EVIDENCE-GUIDE.md) — how to review the projects and assess my role.
+- [Business Systems & AI Project Portfolio](./BUSINESS_SYSTEMS_ANALYST_PORTFOLIO.md)
+- [AI Integration & Automation CV](./AI_INTEGRATION_AUTOMATION_CV.md)
+
+## Project case studies
+
+| Project | Public case study | Source access / status note |
 |---|---|---|
-| [mzawavi-ai-automation-portfolio](https://github.com/mzawavi-tech/mzawavi-ai-automation-portfolio) | Professional portfolio / Business Systems Analysis | Main profile, selected case studies and professional background. |
-| [mainbelajar](https://github.com/mzawavi-tech/mainbelajar) | Education technology | MainBelajar learning project. |
-| [fb-group-auto-post](https://github.com/mzawavi-tech/fb-group-auto-post) | Marketing automation | Facebook group posting automation project. |
-| [RBPS-ARKEMA-SD2026](https://github.com/mzawavi-tech/RBPS-ARKEMA-SD2026) | Operations / HSE documentation | Project repository; review its contents for relevant work samples. |
+| MiraAI — AI Knowledge & Workflow Platform | [Read case study](./MIRAAI-PROJECT-CASE-STUDY.md) | Public sanitized description; no public source/demo URL asserted. WhatsApp end-to-end production test was not verified in the documented implementation snapshot. |
+| Referly — B2B Referral & Affiliate SaaS | [Read case study](./REFERLY-PROJECT-CASE-STUDY.md) | [Source repository](https://github.com/mzawavi-tech/ref-affiliate-b2b-saas) is private. Documented state is a single-tenant codebase, pre-multi-tenant. |
+| Aviation Bowser Maintenance — PPM / CM | [Read case study](./AVIATION-BOWSER-MAINTENANCE-CASE-STUDY.md) | Sanitized operational case study; browser app hosted on VPS in the documented project context. |
+| MiraAI SHO Tutor — AI Learning & Assessment | [Read case study](./MIRAAI-SHO-TUTOR-PROJECT-CASE-STUDY.md) | [Source repository](https://github.com/mzawavi-tech/miraai-sho-tutor) is private. Documented scope is a personal/local single-user study tool. |
 
-## Private repositories
+## Other repositories
 
-These repositories are part of my development portfolio. They are currently private, so reviewers will not be able to inspect their source code through the links without repository access.
+### Public repositories
 
-| Repository | Area | Project summary |
-|---|---|---|
-| [gptworkpro](https://github.com/mzawavi-tech/gptworkpro) | AI knowledge & workflow platform | GPTWORKPRO ecosystem covering knowledge, learning, workflow, agent and connector capabilities. |
-| [agentic-ai-kickstart](https://github.com/mzawavi-tech/agentic-ai-kickstart) | Agentic AI | Agentic AI starter / experimentation repository. |
-| [TinnyBridge](https://github.com/mzawavi-tech/TinnyBridge) | AI integration / MCP | Integration bridge and MCP-related development. |
-| [Referral_Page](https://github.com/mzawavi-tech/Referral_Page) | Referral landing page / CMS | GenQi referral landing page CMS using Puck Editor and Supabase. |
-| [Youtube](https://github.com/mzawavi-tech/Youtube) | YouTube-related project | YouTube project repository. |
-| [claude-skillset-marketing](https://github.com/mzawavi-tech/claude-skillset-marketing) | AI marketing workflows | Claude-based marketing skillsets and workflows. |
-| [ref-affiliate-b2b-saas](https://github.com/mzawavi-tech/ref-affiliate-b2b-saas) | Referral & affiliate SaaS | Referly B2B referral/affiliate system, including booking, reward and admin workflows. |
-| [miraai-sho-tutor](https://github.com/mzawavi-tech/miraai-sho-tutor) | AI learning / SHO exam preparation | AI tutor project for NIOSH SHO learning and exam preparation. |
-| [ai-video-ad-editor](https://github.com/mzawavi-tech/ai-video-ad-editor) | AI video / advertising | AI video advertisement editing project. |
-| [edugame-ai-v1](https://github.com/mzawavi-tech/edugame-ai-v1) | Education technology / AI game | AI-assisted educational game for preschool and primary learners. |
+| Repository | Area |
+|---|---|
+| [mzawavi-ai-automation-portfolio](https://github.com/mzawavi-tech/mzawavi-ai-automation-portfolio) | Professional portfolio and sanitized case studies |
+| [mainbelajar](https://github.com/mzawavi-tech/mainbelajar) | Education technology |
+| [fb-group-auto-post](https://github.com/mzawavi-tech/fb-group-auto-post) | Marketing automation |
 
-## Selected case studies already documented in this portfolio
+### Private repositories
 
-- **Referly** — B2B referral and affiliate workflow: registration, referral attribution, booking, rewards and admin processes.
-- **MiraAI** — AI knowledge and workflow platform: document/OCR ingestion, knowledge storage and retrieval, LLM responses and WhatsApp Cloud API integration.
-- **Aviation Bowser Maintenance** — PPM, Corrective Maintenance (CM), Google Calendar reminders and procurement-readiness workflow.
+These are listed for context only; source code is not visible to external reviewers unless access is granted.
 
-See the [Business Systems Analyst Portfolio](./BUSINESS_SYSTEMS_ANALYST_PORTFOLIO.md) and [Aviation Bowser Maintenance case study](./AVIATION-BOWSER-MAINTENANCE-CASE-STUDY.md) for more detail.
+| Repository | Area |
+|---|---|
+| [gptworkpro](https://github.com/mzawavi-tech/gptworkpro) | AI knowledge and workflow platform |
+| [agentic-ai-kickstart](https://github.com/mzawavi-tech/agentic-ai-kickstart) | Agentic AI experimentation |
+| [TinnyBridge](https://github.com/mzawavi-tech/TinnyBridge) | Historical integration/MCP experiments |
+| [Referral_Page](https://github.com/mzawavi-tech/Referral_Page) | Referral landing page CMS |
+| [ref-affiliate-b2b-saas](https://github.com/mzawavi-tech/ref-affiliate-b2b-saas) | Referral and affiliate SaaS |
+| [miraai-sho-tutor](https://github.com/mzawavi-tech/miraai-sho-tutor) | AI learning and exam-preparation tool |
+| [ai-video-ad-editor](https://github.com/mzawavi-tech/ai-video-ad-editor) | AI video / advertising |
+| [edugame-ai-v1](https://github.com/mzawavi-tech/edugame-ai-v1) | Education technology / AI game |
 
-## Important note for reviewers
+## How to assess my role
 
-The public/private status above reflects the repository visibility at the time this index was prepared. Private repositories are not presented as publicly inspectable work samples. I can provide a walkthrough or sanitized demonstration of relevant projects during an interview, subject to confidentiality and access restrictions.
+My contribution is centred on understanding the business or operational problem, defining functional requirements and workflow logic, breaking the solution into modules and tasks, directing AI coding tools, reviewing generated implementation, validating expected behaviour and coordinating integration/deployment follow-up.
+
+AI coding tools supported implementation. I do not claim that I personally wrote every line of source code or that I am a professional Python developer.
+
+## Confidentiality
+
+Do not publish credentials, private customer information, client-owned source code, internal asset identifiers or confidential operational documents. Use sanitized screenshots or a controlled walkthrough only when authorized.
