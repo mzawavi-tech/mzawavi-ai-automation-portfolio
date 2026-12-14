@@ -19,6 +19,13 @@ This index brings together selected repositories and public case studies so revi
 - [SwiftHaul Logistics](./demos/swifthaul-logistics/index.html) — fictional logistics SME website.
 - [Logistics website and system scope](./LOGISTICS-WEBSITE-AND-SYSTEM-SCOPE.md) — optional database modules and scope boundaries.
 
+## Website & Digital Solutions Showcase
+
+- **[Website Solutions Showcase](./WEBSITE-SOLUTIONS-SHOWCASE.html)** — interviewer-facing gallery with visual mock screen previews and category links.
+- [AmanahPro — Personal Business Sales Hub](./demos/amanahpro-personal-sales-hub/index.html) — fictional takaful advisor page, adaptable for property and product agents.
+- [SwiftHaul Logistics — Corporate Website](./demos/swifthaul-logistics/index.html) — fictional logistics SME concept.
+- [Logistics Website & System Scope](./LOGISTICS-WEBSITE-AND-SYSTEM-SCOPE.md) — separates the corporate website from optional database-backed modules.
+
 ## SME sales page demo
 
 | Demo | Case study | Status |
