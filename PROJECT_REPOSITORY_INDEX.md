@@ -12,6 +12,12 @@ This index brings together selected repositories and public case studies so revi
 - [Business Systems & AI Project Portfolio](./BUSINESS_SYSTEMS_ANALYST_PORTFOLIO.md)
 - [AI Integration & Automation CV](./AI_INTEGRATION_AUTOMATION_CV.md)
 
+## SME sales page demo
+
+| Demo | Case study | Status |
+|---|---|---|
+| [CoolPro Care — SME Sales Page](./demos/coolpro-care-sales-page/index.html) | [Read case study](./COOLPRO-CARE-SALES-PAGE-CASE-STUDY.md) | Fictional SME lead-generation concept; form is demo-only; no live offer or deployment claimed. |
+
 ## Website concept demo
 
 | Demo | Case study | Status |
