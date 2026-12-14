@@ -25,6 +25,11 @@ AI coding agents support implementation. Business understanding, requirements de
 - **[Project Evidence Guide — start here for interview review](./PROJECT-EVIDENCE-GUIDE.md)**
 - **[Complete Project Repository Index](./PROJECT_REPOSITORY_INDEX.md)**
 
+## SME sales page demo
+
+- [CoolPro Care — SME Sales Page](./demos/coolpro-care-sales-page/index.html) — conversion-focused landing page for a fictional air-conditioning service SME.
+- [CoolPro Care — Case Study](./COOLPRO-CARE-SALES-PAGE-CASE-STUDY.md) — page structure, conversion approach, demo limitations and package scope.
+
 ## Website concept demo
 
 - [ApexPetro Services — Corporate Website Concept](./demos/northline-works/index.html) — responsive mock website for a fictional Malaysian oil & gas services SME.
