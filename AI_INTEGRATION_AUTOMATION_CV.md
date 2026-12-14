@@ -4,7 +4,8 @@
 
 Malaysia · 011-1866 9769 · mzawavi@gmail.com  
 GitHub: https://github.com/mzawavi-tech  
-Portfolio: https://github.com/mzawavi-tech/mzawavi-ai-automation-portfolio
+Portfolio: https://github.com/mzawavi-tech/mzawavi-ai-automation-portfolio  
+Project evidence & case studies: https://github.com/mzawavi-tech/mzawavi-ai-automation-portfolio/blob/main/PROJECT-EVIDENCE-GUIDE.md
 
 ---
 
