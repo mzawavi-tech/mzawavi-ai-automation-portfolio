@@ -139,6 +139,17 @@ Bowser Record → PPM Schedule / CM Record → Checklist Review → Advance Cale
 
 AI-assisted learning and assessment concept, including tutor interactions, evaluation logic and learning/attempt tracking. MCP integration concepts were explored for connecting AI workflows with tools and execution environments.
 
+## Website and digital solutions concept gallery
+
+An interviewer-facing [Website & Digital Solutions Showcase](./WEBSITE-SOLUTIONS-SHOWCASE.html) presents clickable visual mock screens for four concept categories:
+
+- Oil & gas services corporate website.
+- SME lead-generation sales page.
+- Personal business sales hub for takaful, property and product agents.
+- Logistics SME corporate website, with optional database-backed operations modules documented separately.
+
+These are concept demonstrations, not completed client deployments. Contact forms are demo-only; no live CRM, booking, fleet tracking or operational database is connected. Any pricing shown is indicative and subject to a confirmed scope.
+
 ## AI-assisted solution delivery approach
 
 1. **Understand the objective** — identify users, business outcomes and the problem to solve.
