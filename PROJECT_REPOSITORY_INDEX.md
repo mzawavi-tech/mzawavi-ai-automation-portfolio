@@ -16,7 +16,7 @@ This index brings together selected repositories and public case studies so revi
 
 | Demo | Case study | Status |
 |---|---|---|
-| [Northline Works — Corporate Website](./demos/northline-works/index.html) | [Read case study](./NORTHLINE-WORKS-WEBSITE-CONCEPT-CASE-STUDY.md) | Static mock website for a fictional business; contact form is demo-only; no live deployment or client sale claimed. |
+| [ApexPetro Services — Corporate Website](./demos/northline-works/index.html) | [Read case study](./NORTHLINE-WORKS-WEBSITE-CONCEPT-CASE-STUDY.md) | Static mock website for a fictional oil & gas services company; contact form is demo-only; no live deployment or client sale claimed. |
 
 ## Project case studies
 
