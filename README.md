@@ -32,6 +32,13 @@ AI coding agents support implementation. Business understanding, requirements de
 - [SwiftHaul Logistics — Corporate Website](./demos/swifthaul-logistics/index.html) — fictional logistics SME website concept.
 - [Logistics Website & System Scope](./LOGISTICS-WEBSITE-AND-SYSTEM-SCOPE.md) — separates a corporate site from separately priced database-backed operations modules.
 
+## Website & Digital Solutions Showcase
+
+- **[Website Solutions Showcase](./WEBSITE-SOLUTIONS-SHOWCASE.html)** — interviewer-facing gallery with visual mock screen previews and category links.
+- [AmanahPro — Personal Business Sales Hub](./demos/amanahpro-personal-sales-hub/index.html) — fictional takaful advisor page, adaptable for property and product agents.
+- [SwiftHaul Logistics — Corporate Website](./demos/swifthaul-logistics/index.html) — fictional logistics SME concept.
+- [Logistics Website & System Scope](./LOGISTICS-WEBSITE-AND-SYSTEM-SCOPE.md) — separates the corporate website from optional database-backed modules.
+
 ## SME sales page demo
 
 - [CoolPro Care — SME Sales Page](./demos/coolpro-care-sales-page/index.html) — conversion-focused landing page for a fictional air-conditioning service SME.
