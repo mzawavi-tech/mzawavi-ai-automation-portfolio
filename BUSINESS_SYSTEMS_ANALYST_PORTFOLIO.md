@@ -150,6 +150,10 @@ An interviewer-facing [Website & Digital Solutions Showcase](./WEBSITE-SOLUTIONS
 
 These are concept demonstrations, not completed client deployments. Contact forms are demo-only; no live CRM, booking, fleet tracking or operational database is connected. Any pricing shown is indicative and subject to a confirmed scope.
 
+## Website and digital solutions concept gallery
+
+The [Website Solutions Showcase](./WEBSITE-SOLUTIONS-SHOWCASE.html) presents clickable mock screen previews for Oil & Gas corporate websites, SME lead-generation sales pages, personal business pages (takaful/property/product agents), and logistics SME websites. A separate scope note outlines optional database-backed logistics modules. These are fictional concept demonstrations, not completed client deployments; forms are demo-only and no live CRM, booking, fleet tracking or operational database is connected.
+
 ## AI-assisted solution delivery approach
 
 1. **Understand the objective** — identify users, business outcomes and the problem to solve.
