@@ -1,6 +1,6 @@
-# Mohamad Zawavi Muda — Professional Portfolio
+# Mohamad Zawavi Muda — AI Integration & Automation Portfolio
 
-**HSE / Site Safety | Business Systems Analysis | AI Integration & Automation**
+**AI Integration & Automation Specialist | AI-Assisted Solution Delivery | Business Systems | Workflow Automation**
 
 Malaysia · Remote / Hybrid · Open to relocation  
 **Email:** mzawavi@gmail.com · **Phone:** +60 11-1866 9769  
@@ -10,96 +10,81 @@ Malaysia · Remote / Hybrid · Open to relocation
 
 ## Professional profile
 
-Business and IT professional with **14 years of banking IT experience at Bank Islam Malaysia Berhad**, including IT Application Development & Support, plus **2 years of formal IT Project Manager experience**.
+IT and business-systems professional with **14 years of banking IT experience at Bank Islam Malaysia Berhad** and **two years of formal IT Project Manager experience at Koperasi Pembiayaan Syariah Angkasa Berhad (KOPSYA)**.
 
-My banking application responsibilities covered development and enhancement, application/production support, UAT support and system migration support. I handled the **Bill Payment module** and had **MEPS-related responsibilities** among the systems/services under my care.
+My background includes banking application development and enhancement, application/production support, UAT support, system migration support, Bill Payment module responsibilities and MEPS-related responsibilities.
 
-I combine this background with a Bachelor of Management Information Systems, an MBA in Islamic Banking, operational process experience and hands-on development of modern web and AI-enabled business systems.
+My current career focus is **AI integration, workflow automation and AI-assisted application delivery**. I translate business and operational needs into requirements, process flows and application features; direct AI coding tools such as Claude Code and OpenAI Codex; coordinate implementation; and review and validate the resulting workflows and system behaviour.
 
-My core strength is **understanding business processes and translating them into system workflows, requirements, integrations and practical solutions**. AI coding agents accelerate implementation; business analysis and systems thinking guide what should be built and how it should work.
+AI coding agents support implementation. Business understanding, requirements definition, process logic, integration planning and validation guide the solution.
 
-## Safety & HSE job applications
+## CV and portfolio
 
-**[Open the HSE & Site Safety CV](./SAFETY_HSE_CV.md)**
-
-Safety positioning covers oil & gas and petrochemical maintenance, HSE cum logistics/facilities coordination at RBPS, the Arkema SD 2026 Site Safety Supervisor assignment, Aviation Refuelling Coordinator assignment at PDB Senai, and the current data centre painting Site Supervisor role at TK Blasting (from 4 December 2026). The CV records the SHO examination as pending and SSS Yellow Book as not registered; it does not claim either registration.
-
-## Full Business Systems Analyst portfolio
-
-**[Open the Business Systems Analyst Portfolio](./BUSINESS_SYSTEMS_ANALYST_PORTFOLIO.md)**  
-**[Browse the complete project repository index](./PROJECT_REPOSITORY_INDEX.md)**
-
-The portfolio covers:
-- Banking IT application development and support experience at Bank Islam.
-- Bill Payment module and MEPS-related responsibilities.
-- IT Project Management experience.
-- Referly B2B referral and affiliate SaaS.
-- MiraAI knowledge and workflow platform.
-- Aviation Bowser PPM/CM maintenance workflow.
-- Business analysis approach, technical integration literacy and role-fit boundaries.
+- **[AI Integration & Automation CV](./AI_INTEGRATION_AUTOMATION_CV.md)**
+- **[Business Systems & AI Project Portfolio](./BUSINESS_SYSTEMS_ANALYST_PORTFOLIO.md)**
+- **[Complete Project Repository Index](./PROJECT_REPOSITORY_INDEX.md)**
 
 ## Selected project evidence
 
-### 1. Referly — B2B Referral & Affiliate SaaS
-**Next.js · TypeScript · Supabase / PostgreSQL · Puck CMS**
-
-Customer registration, referral-code resolution, member/agent upgrade, booking, reward calculation and admin workflows.
-
-**BSA focus:** user journeys, business rules, data relationships and requirements-to-workflow implementation.
-
-### 2. MiraAI — AI Knowledge & Workflow Platform
+### 1. MiraAI — AI Knowledge & Workflow Platform
 **Node.js · Express · SQLite · LLM APIs · WhatsApp Cloud API · OCR**
 
-Knowledge import, OCR-assisted ingestion, storage, retrieval and conversational response workflows.
+Modular knowledge and workflow platform concept covering knowledge import, OCR-assisted processing, knowledge storage, AI retrieval and WhatsApp Cloud API integration.
 
-**BSA focus:** functional decomposition, information flows, API integration and modular system requirements.
+**Contribution focus:** requirements and module definition, information-flow design, AI-assisted implementation direction, integration review and workflow validation.
 
-### 3. Aviation Bowser Maintenance — PPM, CM & Procurement Readiness
+### 2. Referly — B2B Referral & Affiliate SaaS
+**Next.js · TypeScript · Supabase / PostgreSQL · Puck CMS**
+
+Referral workflows covering registration, referral-code handling, booking, rewards and administration dashboard functions.
+
+**Contribution focus:** business process mapping, workflow requirements, business rules and review of booking-to-reward application behaviour.
+
+### 3. Aviation Bowser Maintenance — PPM / CM Workflow
 **Browser-based application · VPS · Google Calendar**
 
-Per-bowser PPM tracking, corrective maintenance follow-up, advance calendar reminders and checklist/procurement readiness notifications.
+PPM tracking by individual bowser, corrective-maintenance follow-up, advance calendar reminders and procurement-readiness alerts for checklist items requiring stock or purchasing follow-up.
 
-**BSA focus:** operational process analysis, workflow digitisation, exception visibility and cross-functional coordination.
+**Contribution focus:** operational workflow definition, reminder and checklist requirements, AI-assisted implementation direction, review and deployment support.
 
-[Read the sanitized aviation maintenance case study](./AVIATION-BOWSER-MAINTENANCE-CASE-STUDY.md)
+[Read the sanitised aviation maintenance case study](./AVIATION-BOWSER-MAINTENANCE-CASE-STUDY.md)
+
+### 4. MiraAI SHO Tutor — AI Learning Workflow
+
+AI-assisted learning and assessment concept covering tutor workflows, evaluation logic and learning/attempt tracking, with exploration of MCP integration concepts.
 
 ## Core capabilities
 
-- Banking IT and application lifecycle understanding
-- Business process and workflow analysis
-- Requirements clarification and business rules
-- Application development/enhancement and production support
-- UAT and system migration support
-- Stakeholder and project coordination
-- REST APIs, webhooks and system integration
-- JavaScript / TypeScript, Node.js / Express, Next.js
-- SQLite, Supabase / PostgreSQL, Git / GitHub
-- AI / LLM integration and AI-assisted application development
+- Requirements clarification and workflow design
+- Business process mapping and AS-IS / TO-BE analysis
+- AI-assisted application delivery using Claude Code and OpenAI Codex
+- AI / LLM workflow concepts and OCR-assisted knowledge ingestion
+- Application integration: REST APIs, webhooks and WhatsApp Cloud API
+- JavaScript / TypeScript, Node.js / Express and Next.js
+- SQLite, Supabase / PostgreSQL and Git / GitHub
+- UAT support, functional review and implementation coordination
+- VPS-based application deployment
 
 ## Professional experience
 
-- **TK Blasting Sdn Bhd | 4 Dec 2026–Present** — Site Supervisor, data centre painting project; toolbox talks, worker coordination/supervision and job-progress monitoring.
-- **RB Plant Services Sdn Bhd | May 2024–Nov 2026** — HSE cum Logistics & Facilities responsibilities for industrial and oil & gas maintenance operations; includes an Aviation Refuelling Coordinator assignment at PDB Senai (Oct–Nov 2026) and a Site Safety Supervisor assignment at Arkema SD 2026 Turnaround (Aug–Oct 2026).
-- **Ranaco Education & Training Institute | 2014–2019** — Safety Instructor.
 - **Koperasi Pembiayaan Syariah Angkasa Berhad | 2012–2014** — IT Project Manager.
-- **Bank Islam Malaysia Berhad | 1998–2012** — IT Assistant Manager; IT Application Development & Support.
+- **Bank Islam Malaysia Berhad | 1998–2012** — IT Assistant Manager; IT Application Development & Support, including Bill Payment module and MEPS-related responsibilities.
+- **Ranaco Education & Training Institute | 2014–2019** — Technical / Safety Instructor.
+- **WarongMall and independent business activities | 2020–2022** — Business Coach / Business Operations.
+
+## Target roles
+
+AI Integration Specialist · AI Automation Specialist · AI Solutions / Implementation Specialist · Business Systems Analyst · IT Business Analyst · Systems Analyst · Application / Implementation Consultant · Technical Project Delivery
 
 ## Education
 
 - MBA, Islamic Banking — Universiti Kebangsaan Malaysia, 2012
 - Bachelor of Management Information Systems — Oklahoma City University, 1998
 - Diploma in Personnel Management — Universiti Sultan Zainal Abidin
-
-## Target roles
-
-Business Systems Analyst · Senior Business Analyst · IT Business Analyst · Systems Analyst · Application / Implementation Consultant · Banking Technology Business Analyst · AI Solutions Analyst
-
-**Safety / HSE roles:** HSE Coordinator · Safety Supervisor / Site Safety Supervisor (Non-YB) · Site Safety Coordinator · HSE Promoter
-
----
+- Diploma in Secretarial Sciences
 
 ## Accuracy and confidentiality
 
-I do not claim 14 years of formal Business Analyst employment. My 14 years are banking IT experience across application development and support, including UAT and migration support. The exact MEPS components, architecture and protocols have not been confirmed; I do not claim card-switching engineering, ISO8583, NDC+ or card-management platform delivery. Project descriptions are sanitized and exclude client-owned code, confidential records and credentials.
+The portfolio describes AI-assisted project delivery. It does not claim that all source code was personally written by the candidate or claim professional Python developer experience. The 14 years at Bank Islam are banking IT experience, not 14 years of formal Business Analyst employment. The exact MEPS components, architecture and protocols have not been confirmed; no card-switching engineering, ISO8583, NDC+ or card-management platform delivery is claimed. Aviation maintenance workflow descriptions refer to schedule- and checklist-driven automation, not predictive AI. Project descriptions are sanitised and exclude client-owned code, confidential records and credentials.
 
 **Contact:** mzawavi@gmail.com
