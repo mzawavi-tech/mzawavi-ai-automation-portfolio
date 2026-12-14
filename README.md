@@ -27,14 +27,14 @@ AI coding agents support implementation. Business understanding, requirements de
 
 ## Website concept demo
 
-- [Northline Works — Corporate Website Concept](./demos/northline-works/index.html) — responsive mock website for a fictional Malaysian civil-construction SME.
-- [Northline Works — Case Study](./NORTHLINE-WORKS-WEBSITE-CONCEPT-CASE-STUDY.md) — scope, proposed RM3,900 package boundary, demo limitations and walkthrough.
+- [ApexPetro Services — Corporate Website Concept](./demos/northline-works/index.html) — responsive mock website for a fictional Malaysian oil & gas services SME.
+- [ApexPetro Services — Case Study](./NORTHLINE-WORKS-WEBSITE-CONCEPT-CASE-STUDY.md) — scope, proposed RM3,900 package boundary, demo limitations and walkthrough.
 
 ## Project case studies
 
 Each case study explains the problem, workflow, technology, contribution, documented status and an interview walkthrough.
 
-- [Northline Works — Corporate Website Concept](./NORTHLINE-WORKS-WEBSITE-CONCEPT-CASE-STUDY.md)
+- [ApexPetro Services — Corporate Website Concept](./NORTHLINE-WORKS-WEBSITE-CONCEPT-CASE-STUDY.md)
 - [MiraAI — AI Knowledge & Workflow Platform](./MIRAAI-PROJECT-CASE-STUDY.md)
 - [Referly — B2B Referral & Affiliate SaaS](./REFERLY-PROJECT-CASE-STUDY.md)
 - [Aviation Bowser Maintenance — PPM / CM Workflow](./AVIATION-BOWSER-MAINTENANCE-CASE-STUDY.md)
