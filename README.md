@@ -25,6 +25,13 @@ AI coding agents support implementation. Business understanding, requirements de
 - **[Project Evidence Guide — start here for interview review](./PROJECT-EVIDENCE-GUIDE.md)**
 - **[Complete Project Repository Index](./PROJECT_REPOSITORY_INDEX.md)**
 
+## Website & Digital Solutions Showcase
+
+- **[Open interactive showcase gallery](./WEBSITE-SOLUTIONS-SHOWCASE.html)** — interviewer-facing category cards with mock screen previews and links to full demos.
+- [AmanahPro — Personal Business Sales Hub](./demos/amanahpro-personal-sales-hub/index.html) — fictional takaful advisor landing-page concept, adaptable for property and product agents.
+- [SwiftHaul Logistics — Corporate Website](./demos/swifthaul-logistics/index.html) — fictional logistics SME website concept.
+- [Logistics Website & System Scope](./LOGISTICS-WEBSITE-AND-SYSTEM-SCOPE.md) — separates a corporate site from separately priced database-backed operations modules.
+
 ## SME sales page demo
 
 - [CoolPro Care — SME Sales Page](./demos/coolpro-care-sales-page/index.html) — conversion-focused landing page for a fictional air-conditioning service SME.
