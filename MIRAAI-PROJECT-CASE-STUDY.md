@@ -131,7 +131,11 @@ The GPTWORKPRO source repository is **private** and will remain private to prote
 
 For a serious interview, I can provide a controlled walkthrough using sanitised diagrams, selected screenshots or a prepared demonstration that does not expose the private source repository. Access to the source code is not included in the public portfolio.
 
-## 11. Suggested interview walkthrough
+## 11. Sanitised demo visuals
+
+See the [MiraAI / GPTWORKPRO Sanitised Demo Gallery](./MIRAAI-DEMO-GALLERY.md) for illustrative UI reconstructions and a target workflow diagram. These are explicitly labelled as illustrations, not runtime screenshots. They are provided for recruiter review without exposing the private source repository.
+
+## 12. Suggested interview walkthrough
 
 A 10–15 minute discussion can cover:
 1. The business problem and why knowledge governance matters.
