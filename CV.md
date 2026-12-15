@@ -32,7 +32,8 @@ Holds a Bachelor’s degree in Management Information Systems and an MBA in Isla
 - Worked through knowledge-import, OCR-assisted processing, knowledge storage and AI retrieval workflows, including WhatsApp Cloud API integration.
 - Documented the target knowledge architecture, direct-answer versus LLM fallback approach, privacy and approval lifecycle, and Pok Awie Closing DNA requirements.
 - Directed AI-assisted implementation and reviewed application workflows and integration behaviour.
-- **Repository:** https://github.com/mzawavi-tech/gptworkpro *(Private repository; access can be provided to reviewers upon request.)*
+- **Public case study:** https://github.com/mzawavi-tech/mzawavi-ai-automation-portfolio/blob/main/MIRAAI-PROJECT-CASE-STUDY.md *(Sanitised public overview; source repository remains private.)*
+- **Demo gallery:** https://github.com/mzawavi-tech/mzawavi-ai-automation-portfolio/blob/main/MIRAAI-DEMO-GALLERY.md *(Illustrative workflow visuals, not runtime screenshots.)*
 - **Technologies:** Node.js, Express, SQLite, LLM APIs, WhatsApp Cloud API, OCR.
 
 ### Referly — B2B Referral & Affiliate SaaS
