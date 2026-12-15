@@ -1,175 +1,82 @@
 # Mohamad Zawavi Muda
 
-## AI Integration & Automation Specialist | Business Systems & AI Operations
+## AI Integration & Automation Specialist
+**AI-Assisted Solution Delivery | Business Systems | Workflow Automation**
 
-Malaysia | Remote / Hybrid | Open to Relocation  
-Email: mzawavi@gmail.com  
+Malaysia · 011-1866 9769 · mzawawi@gmail.com  
 GitHub: https://github.com/mzawavi-tech  
-Portfolio: https://github.com/mzawavi-tech/mzawavi-ai-automation-portfolio
+Portfolio: https://github.com/mzawavi-tech/mzawavi-ai-automation-portfolio  
+Project evidence: https://github.com/mzawavi-tech/mzawavi-ai-automation-portfolio/blob/main/PROJECT-EVIDENCE-GUIDE.md
 
 ---
 
-## PROFESSIONAL SUMMARY
+## Professional Profile
 
-Business and systems professional with extensive experience across IT, business analysis, project coordination, industrial operations, HSE and logistics, now focused on AI integration and workflow automation.
+IT and business-systems professional with 14 years of banking IT experience at Bank Islam Malaysia Berhad and two years of formal IT project management experience at Koperasi Pembiayaan Syariah Angkasa Berhad (KOPSYA). Experience includes application development and enhancement, application/production support, Bill Payment module responsibilities, MEPS-related responsibilities, UAT support and system migration support.
 
-Combines long-term IT experience with practical, hands-on use of AI coding agents and modern application technologies to turn operational requirements into working digital workflows. Experienced in analysing current processes, identifying gaps and exceptions, designing workflows, coordinating implementation, integrating tools and supporting deployment.
+Currently focused on AI integration, workflow automation and AI-assisted application delivery. Translates business and operational needs into requirements, process flows and application features; directs AI coding tools such as Claude Code and OpenAI Codex; coordinates implementation; and reviews and validates resulting workflows and system behaviour.
 
-Particular strengths include business-first problem solving, AI-assisted application development, workflow automation, API and webhook concepts, operational systems and cross-functional coordination.
+Holds a Bachelor’s degree in Management Information Systems and an MBA in Islamic Banking.
 
-## CORE COMPETENCIES
+## Core Competencies
 
-**AI Integration & Automation**
-- AI-assisted application development using Claude and Codex
-- LLM workflows and AI agents
-- Workflow automation and business process digitisation
-- REST API, webhook and MCP integration concepts
-- Prompt and workflow engineering
-- AI-enabled solution design and implementation coordination
+- **AI-assisted solution delivery:** Requirements-led development with Claude Code and OpenAI Codex; prompt/task design; LLM workflow concepts; OCR-assisted knowledge ingestion; solution review and validation.
+- **Business & process analysis:** Requirements clarification; process mapping; AS-IS / TO-BE analysis; workflow and exception design; stakeholder coordination; UAT support; documentation.
+- **Application & integration:** JavaScript; TypeScript; Node.js; Express; Next.js; REST APIs; webhooks; WhatsApp Cloud API; MCP integration concepts.
+- **Data & platforms:** Supabase; PostgreSQL; SQLite; Git; GitHub; VPS deployment; structured workflow data.
 
-**Business Systems & Analysis**
-- Business requirements gathering
-- AS-IS / TO-BE analysis and process mapping
-- Gap analysis, business rules and exception handling
-- Workflow design and process improvement
-- UAT / acceptance support
-- Requirements documentation and operational reporting
-
-**Technology**
-- Node.js / Express
-- Next.js
-- TypeScript / JavaScript
-- Supabase / PostgreSQL
-- SQLite
-- REST APIs / Webhooks
-- Git / GitHub
-- WhatsApp Cloud API
-- OCR
-- VPS-based application deployment
-
-**Operations**
-- Aviation refuelling operations coordination
-- PPM and corrective maintenance coordination
-- Logistics and facilities coordination
-- HSE coordination and documentation
-- Vendor, contractor and procurement coordination
-- Project coordination and operational reporting
-
----
-
-## SELECTED PROJECT EXPERIENCE
-
-### Aviation Bowser Maintenance Management — PPM, CM & Procurement Readiness
-**Operational workflow digitisation | VPS-hosted web application**
-
-- Developed a browser-based workflow to track Planned Preventive Maintenance (PPM) by individual aviation bowser.
-- Established a separate Corrective Maintenance (CM) workflow to support maintenance records and follow-up.
-- Connected upcoming PPM schedules to advance Google Calendar alerts.
-- Included due timing and required checklist items in advance reminders.
-- Built an advance preparation workflow to alert procurement about items required for upcoming maintenance.
-- Helped identify checklist items that are not available in stock for procurement follow-up.
-- Used Claude as an AI-assisted development partner and deployed the web application on a VPS.
-
-**Capability demonstrated:** Operational process analysis, maintenance workflow design, schedule-driven automation, Google Calendar integration, procurement readiness and AI-assisted application development.
-
-*Public case study is sanitized; client-owned records, asset identifiers, internal checklists and infrastructure details are excluded. Database technology is omitted pending verification.*
-
-### Referly — B2B Referral & Affiliate SaaS
-- Designed and developed a B2B referral workflow covering registration, referral, booking and reward processes.
-- Worked on referral-code resolution, member-to-agent upgrade, booking workflow, reward calculation and admin dashboard.
-- Technology: Next.js, TypeScript, Supabase, PostgreSQL and Puck CMS.
+## Selected AI & Business Systems Projects
 
 ### MiraAI — AI Knowledge & Workflow Platform
-- Designed a modular AI platform architecture covering Knowledge, Learning, Workflow, Agent, Connector and Import Engines.
-- Worked on knowledge import, OCR, knowledge storage, AI retrieval and response workflows.
-- Technology: Node.js, Express, SQLite, LLM APIs, WhatsApp Cloud API and OCR.
+- Defined a modular platform concept spanning Knowledge, Learning, Workflow, Agent, Connector and Import capabilities.
+- Worked through knowledge-import, OCR-assisted processing, knowledge storage and AI retrieval workflows, including WhatsApp Cloud API integration.
+- Directed AI-assisted implementation and reviewed application workflows and integration behaviour.
+- **Technologies:** Node.js, Express, SQLite, LLM APIs, WhatsApp Cloud API, OCR.
 
-### MiraAI SHO Tutor
-- Developed an AI-assisted learning and assessment platform concept with tutor engine, domain model, LLM abstraction, evaluator and learning / attempt tracking.
-- Technology: Node.js, DeepSeek and OpenAI-compatible API architecture.
+### Referly — B2B Referral & Affiliate SaaS
+- Translated referral-business processes into application workflows covering registration, referral-code handling, booking, rewards and administration.
+- Worked on end-to-end process mapping and feature requirements for booking-to-reward workflow and admin dashboard functions.
+- **Technologies:** Next.js, TypeScript, Supabase, PostgreSQL, Puck CMS.
 
-### TinnyBridge / MCP Workflow
-- Worked on MCP-based integration to connect AI-assisted development workflows with tools and execution environments.
+### Aviation Bowser Maintenance Management — PPM / CM Workflow
+- Defined a browser-based workflow to track Planned Preventive Maintenance (PPM) by individual aviation bowser and manage Corrective Maintenance follow-up.
+- Specified advance Google Calendar reminders for upcoming PPM and procurement-readiness alerts for checklist items requiring stock and purchasing follow-up.
+- Directed AI-assisted development, checked the workflow and supported deployment to a VPS. Public case study is sanitised to exclude client records and sensitive operational details.
+- **Technologies:** Web application, Google Calendar reminders, VPS deployment.
 
----
+### MiraAI SHO Tutor — AI Learning Workflow
+- Developed the concept and requirements for an AI-assisted learning and assessment workflow, including tutor interactions, evaluation logic and learning/attempt tracking.
+- Explored MCP integration concepts for connecting AI workflows with external tools and execution environments.
+- **Technologies:** AI-assisted learning workflows, assessment logic, MCP concepts.
 
-## PROFESSIONAL EXPERIENCE
+## Professional Experience
 
-### Aviation Refueling Coordinator / Coordinator | RB Plant Services Sdn Bhd
-**Deployed at PDB, Senai Airport | Oct 2026 – Present**
+### IT Project Manager — Koperasi Pembiayaan Syariah Angkasa Berhad (KOPSYA) | 2012–2014
+- Coordinated IT project activities, requirements, implementation tasks and communication among project stakeholders.
+- Reviewed vendor Request for Proposal (RFP) submissions and assessed proposed solutions against project requirements.
+- Supported vendor clarification, project planning, issue tracking, testing activities and project documentation.
 
-- Coordinate aviation refuelling bowser maintenance-related activities, operational follow-up and communication across stakeholders.
-- Support PPM and CM coordination, maintenance checklist visibility and follow-up actions.
-- Developed a browser-based PPM / CM workflow for individual bowsers, with advance Google Calendar reminders and procurement readiness alerts.
-- Coordinate operational information and outstanding requirements to support maintenance preparation and continuity.
+### IT Assistant Manager — Bank Islam Malaysia Berhad | 1998–2012
+- Accumulated 14 years of banking IT experience in application development, enhancement and production support.
+- Handled the Bill Payment module and held MEPS-related responsibilities among the systems and services under the role.
+- Worked with business users and IT stakeholders to clarify application needs and support system changes.
+- Supported User Acceptance Testing (UAT), application issue follow-up and system migration activities.
 
-### Logistics & Facilities Executive | RB Plant Services Sdn Bhd
-**Jun 2026 – Sep 2026**
+### Earlier Career Background
+- Technical / Safety Instructor — Ranaco Education & Training Institute | 2014–2019.
+- Business Coach / Business Operations — WarongMall and independent business activities | 2020–2022.
 
-- Coordinated logistics, facilities, accommodation, transportation and project support requirements.
-- Worked with project teams, contractors, vendors and site personnel.
-- Prepared reports, records, plans and operational documentation.
+## Education
+- MBA, Islamic Banking — Universiti Kebangsaan Malaysia (UKM), 2012.
+- Bachelor of Management Information Systems — Oklahoma City University, 1998.
+- Diploma in Personnel Management — Universiti Sultan Zainal Abidin (UniSZA).
+- Diploma in Secretarial Sciences.
 
-### HSE Executive | RB Plant Services Sdn Bhd
-**May 2025 – May 2026**
-
-- Coordinated HSE activities, documentation, inspections, toolbox talks, induction and HSE committee activities.
-- Supported ISO 45001-related preparation, HSE planning, KPI reporting and audit activities.
-
-### Logistics Executive | RB Plant Services Sdn Bhd
-**Jun 2024 – Apr 2025**
-
-- Coordinated logistics, transportation and project support with site personnel, contractors and vendors.
-- Prepared records, reports and operational documentation.
-
-### Business Owner / Self-Employed
-**2019 – 2024**
-
-- Managed business operations, customer engagement and digital business activities.
-
-### Safety Instructor | Ranaco
-**2014 – 2019**
-
-- Delivered safety-related training and supported workforce awareness and operational safety activities.
-
-### IT Project Manager | Koperasi Pembiayaan Syariah Angkasa Berhad (KOPSYA)
-**2012 – 2014**
-
-- Coordinated IT projects, requirements, implementation activities and stakeholders.
-- Supported planning, issue tracking, testing and project documentation.
-
-### IT Assistant Manager | Bank Islam Malaysia Berhad
-**1998 – 2012**
-
-- Built long-term experience in IT operations and business systems within a banking environment.
-- Supported technology operations, users, systems and business requirements.
-- Developed strong capabilities in structured problem solving, stakeholder coordination and operational support.
-
-### Material Control & Purchasing Officer
-**1998**
-
-- Supported material control, purchasing and operational coordination.
+## Additional Information
+Languages: Malay and English.  
+Career focus: AI integration, AI-assisted solution delivery, workflow automation, business systems analysis and technical project delivery.  
+Work preference: Remote / hybrid; open to relocation.
 
 ---
 
-## EDUCATION & QUALIFICATIONS
-
-- MBA Islamic Banking — Universiti Kebangsaan Malaysia
-- Bachelor of Management Information Systems — Oklahoma City University
-- Diploma Personnel Management — UniSZA
-- NIOSH Safety & Health Officer course completed
-
----
-
-## TARGET ROLES
-
-- AI Integration & Automation Specialist
-- AI Automation Specialist
-- AI Business Systems Analyst
-- AI Operations Specialist
-- Workflow Automation Specialist
-- Digital Transformation / Business Process Analyst
-
-## WORKING STYLE
-
-Business-first, process-driven and practical. I focus on understanding the operational problem before selecting technology, then use AI tools, integrations and automation to build workable solutions. Comfortable collaborating with technical teams and using AI coding agents to accelerate implementation.
+**Accuracy note:** Project implementation has been carried out with AI coding assistance. The role described here focuses on requirements, workflow and solution direction, implementation coordination, review and validation; it does not claim that all source code was personally written by the candidate. No claim of professional Python developer experience, 3–5 years of professional software-development employment, production-grade RAG implementation or completed MCP product delivery is made.
