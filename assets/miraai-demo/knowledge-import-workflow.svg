@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+<rect width="1440" height="900" fill="#f5f7f9"/>
+<text x="90" y="95" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#172333">MiraAI Knowledge Import — Target Workflow</text>
+<text x="90" y="135" font-family="Arial,sans-serif" font-size="18" fill="#66758a">Conceptual architecture diagram · stages beyond the current implementation are marked as planned</text>
+<g font-family="Arial,sans-serif" text-anchor="middle">
+<rect x="90" y="270" width="210" height="125" rx="15" fill="#ffffff" stroke="#176b63" stroke-width="3"/><text x="195" y="320" font-size="23" font-weight="700" fill="#176b63">Gallery</text><text x="195" y="354" font-size="16" fill="#536273">Image / document</text>
+<rect x="370" y="270" width="210" height="125" rx="15" fill="#ffffff" stroke="#176b63" stroke-width="3"/><text x="475" y="320" font-size="23" font-weight="700" fill="#176b63">OCR</text><text x="475" y="354" font-size="16" fill="#536273">Text extraction</text>
+<rect x="650" y="270" width="210" height="125" rx="15" fill="#fff9ec" stroke="#d19a36" stroke-width="3" stroke-dasharray="9 6"/><text x="755" y="320" font-size="23" font-weight="700" fill="#986b1e">Knowledge Inbox</text><text x="755" y="354" font-size="16" fill="#806b47">Integration in progress</text>
+<rect x="930" y="270" width="210" height="125" rx="15" fill="#fff9ec" stroke="#d19a36" stroke-width="3" stroke-dasharray="9 6"/><text x="1035" y="320" font-size="23" font-weight="700" fill="#986b1e">Knowledge Queue</text><text x="1035" y="354" font-size="16" fill="#806b47">Integration in progress</text>
+<rect x="1210" y="270" width="170" height="125" rx="15" fill="#fff9ec" stroke="#d19a36" stroke-width="3" stroke-dasharray="9 6"/><text x="1295" y="320" font-size="22" font-weight="700" fill="#986b1e">Processor</text><text x="1295" y="354" font-size="15" fill="#806b47">Target stage</text>
+</g>
+<g stroke="#718096" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M300 332h62m-12-12 12 12-12 12"/><path d="M580 332h62m-12-12 12 12-12 12"/><path d="M860 332h62m-12-12 12 12-12 12"/><path d="M1140 332h62m-12-12 12 12-12 12"/></g>
+<rect x="500" y="520" width="440" height="135" rx="16" fill="#eaf3f1" stroke="#176b63" stroke-width="3"/>
+<text x="720" y="570" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#176b63">Knowledge Engine</text>
+<text x="720" y="608" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#405d59">Store and retrieve approved knowledge</text>
+<path d="M1295 395v70H720v43" stroke="#718096" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M708 496l12 12 12-12" stroke="#718096" stroke-width="4" fill="none"/>
+<rect x="90" y="735" width="1260" height="75" rx="12" fill="#ffffff" stroke="#dbe2ea"/>
+<circle cx="130" cy="772" r="9" fill="#176b63"/><text x="152" y="779" text-anchor="start" font-family="Arial,sans-serif" font-size="16" fill="#475569">Existing screen / OCR work documented</text>
+<circle cx="590" cy="772" r="9" fill="#d19a36"/><text x="612" y="779" text-anchor="start" font-family="Arial,sans-serif" font-size="16" fill="#475569">Integration stages in progress or planned — not presented as complete</text>
+</svg>
