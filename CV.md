@@ -36,6 +36,13 @@ Holds a Bachelor’s degree in Management Information Systems and an MBA in Isla
 - **Demo gallery:** https://github.com/mzawavi-tech/mzawavi-ai-automation-portfolio/blob/main/MIRAAI-DEMO-GALLERY.md *(Illustrative workflow visuals, not runtime screenshots.)*
 - **Technologies:** Node.js, Express, SQLite, LLM APIs, WhatsApp Cloud API, OCR.
 
+### MZAWAVI TECH STUDIO — AI-Assisted Web Design & Digital Solutions Studio
+- Defined a phased private studio for organising website and digital-solution projects, with structured solution categories, workflow statuses and version governance.
+- Directed AI-assisted development of the Phase 1 foundation, including a catalogue of 16 categories and 81 solution types, published-version locking, seven controlled reference copies and responsive preview targets (1440 px, 768 px and 390 px).
+- Phase 1 code has been pushed to a private repository branch; owner-side setup with Supabase credentials and automated testing remain pending.
+- **Project status:** In development; not yet verified as fully tested, deployed or production-ready. Later-phase UI screens and public publishing capabilities are not claimed as complete.
+- **Public case study:** https://github.com/mzawavi-tech/mzawavi-ai-automation-portfolio/blob/main/MZAWAVI-TECH-STUDIO-CASE-STUDY.md *(Sanitised overview; source repository remains private.)*
+
 ### Referly — B2B Referral & Affiliate SaaS
 - Translated referral-business processes into application workflows covering registration, referral-code handling, booking, rewards and administration.
 - Worked on end-to-end process mapping and feature requirements for booking-to-reward workflow and admin dashboard functions.
