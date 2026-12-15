@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+<rect width="1440" height="900" fill="#f4f6f8"/>
+<rect x="0" y="0" width="1440" height="78" fill="#ffffff"/>
+<text x="58" y="48" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#18212f">GPTWORKPRO</text>
+<text x="1380" y="47" text-anchor="end" font-family="Arial,sans-serif" font-size="15" fill="#718096">PORTFOLIO UI ILLUSTRATION · 02</text>
+<rect x="270" y="125" width="900" height="690" rx="20" fill="#ffffff" stroke="#dbe2ea" stroke-width="2"/>
+<text x="320" y="190" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#172333">Knowledge Engine</text>
+<text x="320" y="226" font-family="Arial,sans-serif" font-size="17" fill="#68778a">Browse extracted knowledge records stored by the application.</text>
+<rect x="320" y="280" width="800" height="430" rx="14" fill="#f8fafc" stroke="#e0e6ed" stroke-width="1.5"/>
+<circle cx="720" cy="445" r="46" fill="#e3efed"/>
+<rect x="696" y="425" width="48" height="42" rx="5" fill="none" stroke="#176b63" stroke-width="4"/>
+<path d="M705 438h30M705 448h24M705 458h18" stroke="#176b63" stroke-width="3" stroke-linecap="round"/>
+<text x="720" y="535" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#344256">No Knowledge Found</text>
+<text x="720" y="572" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#718096">Knowledge records will appear here when available.</text>
+<rect x="320" y="754" width="800" height="34" rx="8" fill="#fff6e5"/>
+<text x="340" y="777" font-family="Arial,sans-serif" font-size="14" fill="#8a5b12">Illustrative reconstruction of the documented empty state; sample records are intentionally not fabricated.</text>
+</svg>
