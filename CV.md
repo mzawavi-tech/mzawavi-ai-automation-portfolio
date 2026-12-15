@@ -27,10 +27,12 @@ Holds a Bachelor’s degree in Management Information Systems and an MBA in Isla
 
 ## Selected AI & Business Systems Projects
 
-### MiraAI — AI Knowledge & Workflow Platform
+### MiraAI / GPTWORKPRO — AI Knowledge & Workflow Platform
 - Defined a modular platform concept spanning Knowledge, Learning, Workflow, Agent, Connector and Import capabilities.
 - Worked through knowledge-import, OCR-assisted processing, knowledge storage and AI retrieval workflows, including WhatsApp Cloud API integration.
+- Documented the target knowledge architecture, direct-answer versus LLM fallback approach, privacy and approval lifecycle, and Pok Awie Closing DNA requirements.
 - Directed AI-assisted implementation and reviewed application workflows and integration behaviour.
+- **Repository:** https://github.com/mzawavi-tech/gptworkpro *(Private repository; access can be provided to reviewers upon request.)*
 - **Technologies:** Node.js, Express, SQLite, LLM APIs, WhatsApp Cloud API, OCR.
 
 ### Referly — B2B Referral & Affiliate SaaS
