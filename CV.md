@@ -1,7 +1,7 @@
 # Mohamad Zawavi Muda
 
 ## AI Integration & Automation Specialist
-**AI-Assisted Solution Delivery | Business Systems | Workflow Automation**
+**AI-Assisted Software Delivery | Vibe Coding | Business Systems & Workflow Automation**
 
 Malaysia · 011-1866 9769 · mzawawi@gmail.com  
 GitHub: https://github.com/mzawavi-tech  
@@ -14,16 +14,25 @@ Project evidence: https://github.com/mzawavi-tech/mzawavi-ai-automation-portfoli
 
 IT and business-systems professional with 14 years of banking IT experience at Bank Islam Malaysia Berhad and two years of formal IT project management experience at Koperasi Pembiayaan Syariah Angkasa Berhad (KOPSYA). Experience includes application development and enhancement, application/production support, Bill Payment module responsibilities, MEPS-related responsibilities, UAT support and system migration support.
 
-Currently focused on AI integration, workflow automation and AI-assisted application delivery. Translates business and operational needs into requirements, process flows and application features; directs AI coding tools such as Claude Code and OpenAI Codex; coordinates implementation; and reviews and validates resulting workflows and system behaviour.
+Currently focused on AI-assisted software delivery, vibe coding, AI integration and workflow automation. Uses AI coding tools as development collaborators to translate business needs into structured requirements, break work into implementation tasks, generate and refine application code, work with repository changes, and review implementation against expected workflows. Brings a business-systems and project-delivery perspective to AI-assisted development, with emphasis on clear specifications, controlled scope, integration requirements and testing evidence.
 
 Holds a Bachelor’s degree in Management Information Systems and an MBA in Islamic Banking.
 
-## Core Competencies
+## Vibe Coding & AI-Assisted Development Skills
 
-- **AI-assisted solution delivery:** Requirements-led development with Claude Code and OpenAI Codex; prompt/task design; LLM workflow concepts; OCR-assisted knowledge ingestion; solution review and validation.
-- **Business & process analysis:** Requirements clarification; process mapping; AS-IS / TO-BE analysis; workflow and exception design; stakeholder coordination; UAT support; documentation.
-- **Application & integration:** JavaScript; TypeScript; Node.js; Express; Next.js; REST APIs; webhooks; WhatsApp Cloud API; MCP integration concepts.
-- **Data & platforms:** Supabase; PostgreSQL; SQLite; Git; GitHub; VPS deployment; structured workflow data.
+- **AI coding workflow:** Claude Code and OpenAI Codex; context and prompt preparation; task decomposition; iterative code generation and refinement; giving AI tools repository-level implementation instructions.
+- **Product-to-code translation:** Convert business ideas into requirements, user flows, feature lists, acceptance criteria, data structures and phased implementation plans.
+- **Codebase and change review:** Navigate project repositories; inspect generated files and code changes; review diffs; check implementation against specifications; maintain clear project documentation.
+- **Web application delivery:** AI-assisted work across frontend and backend application tasks; responsive UI requirements; component and page workflows; application configuration and environment setup.
+- **Integration and data workflows:** REST API and webhook concepts; WhatsApp Cloud API integration; Supabase, PostgreSQL and SQLite; OCR-assisted ingestion and LLM-enabled workflows.
+- **Quality and release workflow:** Define test scenarios; work with automated test commands and results; plan UAT and manual verification; use Git/GitHub branches and commits to manage development work. Some project setup and test execution remain owner-side tasks.
+- **Technical stack exposure:** JavaScript, TypeScript, Node.js, Express, Next.js, Supabase, PostgreSQL, SQLite, Git and GitHub.
+
+## Core Business & Delivery Competencies
+
+- Business and systems analysis: requirements clarification, AS-IS / TO-BE analysis, process mapping, workflow and exception design.
+- Project delivery: scope definition, phased roadmaps, stakeholder coordination, issue tracking, UAT support and documentation.
+- AI solution design: LLM workflow concepts, OCR-assisted knowledge ingestion, knowledge retrieval concepts, API integration and MCP integration concepts.
 
 ## Selected AI & Business Systems Projects
 
@@ -39,6 +48,7 @@ Holds a Bachelor’s degree in Management Information Systems and an MBA in Isla
 ### MZAWAVI TECH STUDIO — AI-Assisted Web Design & Digital Solutions Studio
 - Defined a phased private studio for organising website and digital-solution projects, with structured solution categories, workflow statuses and version governance.
 - Directed AI-assisted development of the Phase 1 foundation, including a catalogue of 16 categories and 81 solution types, published-version locking, seven controlled reference copies and responsive preview targets (1440 px, 768 px and 390 px).
+- Applied a specification-led vibe-coding workflow: defined requirements and acceptance scope, delegated implementation tasks to AI coding tools, reviewed repository changes and documented owner-side setup and verification steps.
 - Phase 1 code has been pushed to a private repository branch; owner-side setup with Supabase credentials and automated testing remain pending.
 - **Project status:** In development; not yet verified as fully tested, deployed or production-ready. Later-phase UI screens and public publishing capabilities are not claimed as complete.
 - **Public case study:** https://github.com/mzawavi-tech/mzawavi-ai-automation-portfolio/blob/main/MZAWAVI-TECH-STUDIO-CASE-STUDY.md *(Sanitised overview; source repository remains private.)*
@@ -84,9 +94,9 @@ Holds a Bachelor’s degree in Management Information Systems and an MBA in Isla
 
 ## Additional Information
 Languages: Malay and English.  
-Career focus: AI integration, AI-assisted solution delivery, workflow automation, business systems analysis and technical project delivery.  
+Career focus: AI-assisted software delivery, vibe coding, AI integration, workflow automation, business systems analysis and technical project delivery.  
 Work preference: Remote / hybrid; open to relocation.
 
 ---
 
-**Accuracy note:** Project implementation has been carried out with AI coding assistance. The role described here focuses on requirements, workflow and solution direction, implementation coordination, review and validation; it does not claim that all source code was personally written by the candidate. No claim of professional Python developer experience, 3–5 years of professional software-development employment, production-grade RAG implementation or completed MCP product delivery is made.
+**Accuracy note:** Project implementation has been carried out with AI coding assistance. The role described here focuses on requirements, workflow and solution direction, implementation coordination, repository review and validation planning; it does not claim that all source code was personally written by the candidate. Project-specific setup and test execution are identified where still pending. No claim of professional Python developer experience, 3–5 years of professional software-development employment, production-grade RAG implementation or completed MCP product delivery is made.
